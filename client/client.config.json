@@ -1,0 +1,14 @@
+{
+    "company": {
+        "name": "The Codewyre",
+        "website": "https://example.com",
+        "email": "info@example.com",
+        "phone": "",
+        "address": ""
+    },
+    "branding": {
+        "logo": "",
+        "primaryColor": "#111827",
+        "secondaryColor": "#2563eb"
+    }
+}

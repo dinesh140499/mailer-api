@@ -1,13 +1,8 @@
 import { Router } from "express";
+import { sendEmail } from "./email/email.controller.js";
 
 const router = Router();
 
-router.post("/send", (req, res) => {
-  res.status(501).json({
-    success: false,
-    message: "Email sending is not implemented yet",
-  });
-});
+router.post("/send", sendEmail);
 
-
-export default router
+export default router;
